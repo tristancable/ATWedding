@@ -9,6 +9,7 @@ export default function RsvpCta() {
           src="/flower-2.png"
           alt=""
           fill
+          sizes="(min-width: 768px) 448px, 320px"
           className="object-contain object-top"
         />
       </div>

@@ -27,6 +27,7 @@ export default function Home() {
                 src="/bridgedip.png"
                 alt="Aubrey and Tristan in Venice"
                 fill
+                sizes="(min-width: 768px) 448px, 90vw"
                 className="object-cover"
                 priority
               />
